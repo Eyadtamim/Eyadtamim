@@ -28,27 +28,27 @@
 
 <img align="right" width="320" src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=14&duration=2500&pause=600&color=7EE787&vCenter=true&width=320&height=80&lines=const+eyad+%3D+%7B;++role%3A+%22UI%2FUX+%26+Front-End%22%2C;++stack%3A+%22MEAN%22%2C;++lookingForWork%3A+true;%7D" alt="code card" />
 
-- 🎨 I design in **Figma** and build responsive, pixel-accurate interfaces
-- ⚛️ Building with **Angular** and **React**, now going full-stack with the **MEAN stack**
-- 🎓 CS graduate (Aviation Information Systems), **Zagazig National University**
-- 💼 Looking for a **junior UI/UX or front-end role** (on-site, hybrid or remote)
+- I design in **Figma** and build responsive, pixel-accurate interfaces
+- Building with **Angular** and **React**, now going full-stack with the **MEAN stack**
+- CS graduate (Aviation Information Systems), **Zagazig National University**
+- Looking for a **junior UI/UX or front-end role** (on-site, hybrid or remote)
 
 ---
 
-## 🛠️ Tech & Tools
+## Tech & Tools
 
 <div align="center">
 
-### 🎨 Design
+### Design
 <img src="https://skillicons.dev/icons?i=figma,ps&perline=8" alt="Design tools" />
 
-### 🖥️ Front-End
+### Front-End
 <img src="https://skillicons.dev/icons?i=html,css,js,angular,react,bootstrap,tailwind&perline=8" alt="Front-end" />
 
-### ⚙️ MEAN Stack (Back-End)
+### MEAN Stack (Back-End)
 <img src="https://skillicons.dev/icons?i=mongodb,express,angular,nodejs&perline=8" alt="MEAN stack" />
 
-### 🧰 Tools
+### Tools
 <img src="https://skillicons.dev/icons?i=git,github,vscode&perline=8" alt="Tools" />
 
 </div>
@@ -57,29 +57,29 @@
 
 ```mermaid
 flowchart LR
-    A["🅰️ Angular<br/>(Front-End)"] -->|HTTP / REST| B["🟩 Express.js<br/>(API Layer)"]
-    B --> C["🟢 Node.js<br/>(Runtime)"]
-    C --> D[("🍃 MongoDB<br/>(Database)")]
+    A["Angular<br/>(Front-End)"] -->|HTTP / REST| B["🟩 Express.js<br/>(API Layer)"]
+    B --> C["Node.js<br/>(Runtime)"]
+    C --> D[("MongoDB<br/>(Database)")]
     D -.->|JSON| A
 ```
 
-> ⚛️ I also work with **React** for component-driven UIs, so I can pick the right tool for each project.
+> I also work with **React** for component-driven UIs, so I can pick the right tool for each project.
 
 ---
 
-## 🚀 Featured Projects
+## Featured Projects
 
 | Project | Description | Focus |
 | :-- | :-- | :-- |
-| ✈️ **TRAVORA** | Real-time flight & baggage tracking platform | `UI/UX` |
-| ⚽ **KYX** | Sports pitch booking app | `UI/UX` |
-| 👟 **PUMA** | E-commerce redesign | `UI/UX` · `Front-End` |
+|  **TRAVORA** | Real-time flight & baggage tracking platform | `UI/UX` |
+|  **KYX** | Sports pitch booking app | `UI/UX` |
+|  **PUMA** | E-commerce redesign | `UI/UX` · `Front-End` |
 
-👉 See the full case studies on my [Portfolio](https://eyadtamim.github.io) and [Behance](https://www.behance.net/eyadtamiim).
+ See the full case studies on my [Portfolio](https://eyadtamim.github.io) and [Behance](https://www.behance.net/eyadtamiim).
 
 ---
 
-## 📊 GitHub Stats
+## GitHub Stats
 
 <div align="center">
 
@@ -108,7 +108,7 @@ flowchart LR
 
 <div align="center">
 
-### 📫 Let's build something great together
+### Let's build something great together
 
 <a href="mailto:eyadtamiim@gmail.com"><img src="https://img.shields.io/badge/Say%20Hello-58a6ff?style=for-the-badge&logo=maildotru&logoColor=white" alt="Say hello" /></a>
 
